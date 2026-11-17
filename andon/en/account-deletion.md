@@ -13,7 +13,7 @@ Deletion is **immediate and permanent**: you are signed out of all your devices 
 
 ## 2. If you no longer have access to the application
 
-Write to **achats@intelligenceindustrielle.com**, subject "Andon account deletion", from your account's email address. We delete the account and confirm it within 30 days. Your organization, which manages your account, can also delete it.
+Write to **support@intelligenceindustrielle.com**, subject "Andon account deletion", from your account's email address. We delete the account and confirm it within 30 days. Your organization, which manages your account, can also delete it.
 
 ## 3. What is deleted
 

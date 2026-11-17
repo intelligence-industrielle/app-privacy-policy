@@ -1,6 +1,6 @@
 **Support — Andon**
 
-Need help with the Andon app? Write to **achats@intelligenceindustrielle.com** with your organization, your phone (model, iOS or Android) and the app version (App settings → About). We usually answer within one business day.
+Need help with the Andon app? Write to **support@intelligenceindustrielle.com** with your organization, your phone (model, iOS or Android) and the app version (App settings → About). We usually answer within one business day.
 
 **Frequently asked questions**
 

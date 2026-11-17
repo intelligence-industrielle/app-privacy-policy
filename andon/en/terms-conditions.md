@@ -32,4 +32,4 @@ These terms are governed by the laws of Québec and Canada.
 
 **Changes and contact**
 
-We will post any change on this page. Effective as of 2026-11-02. Questions: achats@intelligenceindustrielle.com
+We will post any change on this page. Effective as of 2026-11-02. Questions: support@intelligenceindustrielle.com

@@ -13,7 +13,7 @@ La suppression est **immédiate et définitive** : vous êtes déconnecté de to
 
 ## 2. Si vous n'avez plus accès à l'application
 
-Écrivez à **achats@intelligenceindustrielle.com**, objet « Suppression de compte Andon », depuis l'adresse courriel de votre compte. Nous supprimons le compte et vous le confirmons dans un délai de 30 jours. Votre organisation, qui gère votre compte, peut aussi le supprimer.
+Écrivez à **support@intelligenceindustrielle.com**, objet « Suppression de compte Andon », depuis l'adresse courriel de votre compte. Nous supprimons le compte et vous le confirmons dans un délai de 30 jours. Votre organisation, qui gère votre compte, peut aussi le supprimer.
 
 ## 3. Ce qui est supprimé
 

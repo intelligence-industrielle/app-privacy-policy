@@ -48,7 +48,7 @@ You may request access to, correction or deletion of your information, and withd
 
 **Controller and contact**
 
-Intelligence Industrielle inc., person in charge of the protection of personal information: achats@intelligenceindustrielle.com
+Intelligence Industrielle inc., person in charge of the protection of personal information: support@intelligenceindustrielle.com
 
 **Changes**
 

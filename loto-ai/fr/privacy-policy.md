@@ -66,7 +66,7 @@ Les utilisateurs peuvent :
 - Demander la correction ou la suppression de leurs données
 
 Toute demande peut être adressée à l’adresse suivante :
-[achats@intelligenceindustrielle.com](mailto:achats@intelligenceindustrielle.com)
+[support@intelligenceindustrielle.com](mailto:support@intelligenceindustrielle.com)
 
 ## 8. Enfants
 
@@ -79,6 +79,6 @@ Cette politique de confidentialité peut être mise à jour à tout moment. Les 
 ## 10. Contact
 
 Pour toute question concernant cette politique de confidentialité, vous pouvez contacter le Prestataire de services à :
-[achats@intelligenceindustrielle.com](mailto:achats@intelligenceindustrielle.com)
+[support@intelligenceindustrielle.com](mailto:support@intelligenceindustrielle.com)
 
 Date d’entrée en vigueur : 2026-04-08

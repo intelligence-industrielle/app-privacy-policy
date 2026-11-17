@@ -1,6 +1,6 @@
 **Support — Gloup**
 
-Besoin d'aide avec Gloup ? Écrivez à **achats@intelligenceindustrielle.com** en précisant votre appareil (iPhone, iPad ou Android) et la version de l'Application (Espace parents → Confidentialité et aide). Nous répondons en général sous un jour ouvrable.
+Besoin d'aide avec Gloup ? Écrivez à **support@intelligenceindustrielle.com** en précisant votre appareil (iPhone, iPad ou Android) et la version de l'Application (Espace parents → Confidentialité et aide). Nous répondons en général sous un jour ouvrable.
 
 **Questions fréquentes**
 

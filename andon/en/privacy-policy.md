@@ -62,7 +62,7 @@ The Application is intended for employees, not for people under 16.
 
 **Controller and contact**
 
-Intelligence Industrielle inc., person in charge of the protection of personal information: achats@intelligenceindustrielle.com
+Intelligence Industrielle inc., person in charge of the protection of personal information: support@intelligenceindustrielle.com
 
 **Changes**
 

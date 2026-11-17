@@ -62,7 +62,7 @@ L'Application est destinée à des employés, pas aux personnes de moins de 16 a
 
 **Responsable et contact**
 
-Intelligence Industrielle inc., responsable de la protection des renseignements personnels : achats@intelligenceindustrielle.com
+Intelligence Industrielle inc., responsable de la protection des renseignements personnels : support@intelligenceindustrielle.com
 
 **Modifications**
 

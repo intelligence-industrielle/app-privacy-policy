@@ -48,7 +48,7 @@ Vous pouvez demander l'accès à vos renseignements, leur correction ou leur sup
 
 **Responsable et contact**
 
-Intelligence Industrielle inc., responsable de la protection des renseignements personnels : achats@intelligenceindustrielle.com
+Intelligence Industrielle inc., responsable de la protection des renseignements personnels : support@intelligenceindustrielle.com
 
 **Modifications**
 

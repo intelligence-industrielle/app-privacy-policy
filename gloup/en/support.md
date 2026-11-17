@@ -1,6 +1,6 @@
 **Support — Gloup**
 
-Need help with Gloup? Write to **achats@intelligenceindustrielle.com** with your device (iPhone, iPad or Android) and the Application version (Parents' area → Privacy and help). We usually reply within one business day.
+Need help with Gloup? Write to **support@intelligenceindustrielle.com** with your device (iPhone, iPad or Android) and the Application version (Parents' area → Privacy and help). We usually reply within one business day.
 
 **Frequently asked questions**
 

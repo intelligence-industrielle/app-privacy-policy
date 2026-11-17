@@ -66,7 +66,7 @@ Users may:
 - Request correction or deletion of their data
 
 Requests can be sent to:
-[achats@intelligenceindustrielle.com](mailto:achats@intelligenceindustrielle.com)
+[support@intelligenceindustrielle.com](mailto:support@intelligenceindustrielle.com)
 
 ## 8. Children
 
@@ -79,6 +79,6 @@ This Privacy Policy may be updated at any time. Any changes will be published on
 ## 10. Contact
 
 For any questions regarding this Privacy Policy, you may contact the Service Provider at:
-[achats@intelligenceindustrielle.com](mailto:achats@intelligenceindustrielle.com)
+[support@intelligenceindustrielle.com](mailto:support@intelligenceindustrielle.com)
 
 Effective date: 2026-04-08

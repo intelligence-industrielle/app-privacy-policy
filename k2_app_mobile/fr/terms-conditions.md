@@ -34,4 +34,4 @@ Ces termes et conditions sont en vigueur à compter du 2026-02-06
 
 **Nous contacter**
 
-Si vous avez des questions ou des suggestions concernant les Termes et Conditions, n'hésitez pas à contacter le Prestataire de services à achats@intelligenceindustrielle.com.
+Si vous avez des questions ou des suggestions concernant les Termes et Conditions, n'hésitez pas à contacter le Prestataire de services à support@intelligenceindustrielle.com.

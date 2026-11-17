@@ -38,4 +38,4 @@ Ces conditions sont régies par les lois du Québec et du Canada, sans priver un
 
 **Modifications et contact**
 
-Nous publierons toute modification sur cette page. En vigueur à compter du 2026-11-13. Questions : achats@intelligenceindustrielle.com
+Nous publierons toute modification sur cette page. En vigueur à compter du 2026-11-13. Questions : support@intelligenceindustrielle.com

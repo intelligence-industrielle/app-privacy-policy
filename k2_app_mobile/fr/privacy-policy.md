@@ -47,13 +47,13 @@ Vous pouvez arrêter toute collecte d'informations par l'Application facilement 
 
 **Politique de conservation des données**
 
-Le Prestataire de services conservera les données fournies par l'utilisateur aussi longtemps que vous utiliserez l'Application et pendant une période raisonnable par la suite. Si vous souhaitez qu'ils suppriment les données fournies par l'utilisateur que vous avez fournies via l'Application, veuillez les contacter à achats@intelligenceindustrielle.com et ils répondront dans un délai raisonnable.
+Le Prestataire de services conservera les données fournies par l'utilisateur aussi longtemps que vous utiliserez l'Application et pendant une période raisonnable par la suite. Si vous souhaitez qu'ils suppriment les données fournies par l'utilisateur que vous avez fournies via l'Application, veuillez les contacter à support@intelligenceindustrielle.com et ils répondront dans un délai raisonnable.
 
 **Enfants**
 
 Le Prestataire de services n'utilise pas l'Application pour solliciter sciemment des données auprès d'enfants de moins de 13 ans ou pour leur faire du marketing.
 
-L'Application ne s'adresse à personne de moins de 13 ans. Le Prestataire de services ne collecte pas sciemment d'informations personnellement identifiables auprès d'enfants de moins de 13 ans. Dans le cas où le Prestataire de services découvrirait qu'un enfant de moins de 13 ans a fourni des informations personnelles, le Prestataire de services les supprimera immédiatement de ses serveurs. Si vous êtes un parent ou un tuteur et que vous savez que votre enfant nous a fourni des informations personnelles, veuillez contacter le Prestataire de services (achats@intelligenceindustrielle.com) afin qu'ils puissent prendre les mesures nécessaires.
+L'Application ne s'adresse à personne de moins de 13 ans. Le Prestataire de services ne collecte pas sciemment d'informations personnellement identifiables auprès d'enfants de moins de 13 ans. Dans le cas où le Prestataire de services découvrirait qu'un enfant de moins de 13 ans a fourni des informations personnelles, le Prestataire de services les supprimera immédiatement de ses serveurs. Si vous êtes un parent ou un tuteur et que vous savez que votre enfant nous a fourni des informations personnelles, veuillez contacter le Prestataire de services (support@intelligenceindustrielle.com) afin qu'ils puissent prendre les mesures nécessaires.
 
 **Sécurité**
 
@@ -71,4 +71,4 @@ En utilisant l'Application, vous consentez au traitement de vos informations tel
 
 **Nous contacter**
 
-Si vous avez des questions concernant la confidentialité lors de l'utilisation de l'Application, ou si vous avez des questions sur les pratiques, veuillez contacter le Prestataire de services par e-mail à achats@intelligenceindustrielle.com.
+Si vous avez des questions concernant la confidentialité lors de l'utilisation de l'Application, ou si vous avez des questions sur les pratiques, veuillez contacter le Prestataire de services par e-mail à support@intelligenceindustrielle.com.

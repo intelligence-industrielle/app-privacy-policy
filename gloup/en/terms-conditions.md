@@ -38,4 +38,4 @@ These terms are governed by the laws of Quebec and Canada, without depriving a c
 
 **Changes and contact**
 
-We will post any change on this page. Effective 2026-11-13. Questions: achats@intelligenceindustrielle.com
+We will post any change on this page. Effective 2026-11-13. Questions: support@intelligenceindustrielle.com

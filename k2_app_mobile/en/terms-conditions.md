@@ -34,4 +34,4 @@ These terms and conditions are effective as of 2026-02-06
 
 **Contact Us**
 
-If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at achats@intelligenceindustrielle.com.
+If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at support@intelligenceindustrielle.com.

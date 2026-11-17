@@ -1,6 +1,6 @@
 **Support — Andon**
 
-Besoin d'aide avec l'application Andon ? Écrivez à **achats@intelligenceindustrielle.com** en précisant votre organisation, votre téléphone (modèle, iOS ou Android) et la version de l'app (Réglages de l'application → À propos). Nous répondons en général sous un jour ouvrable.
+Besoin d'aide avec l'application Andon ? Écrivez à **support@intelligenceindustrielle.com** en précisant votre organisation, votre téléphone (modèle, iOS ou Android) et la version de l'app (Réglages de l'application → À propos). Nous répondons en général sous un jour ouvrable.
 
 **Questions fréquentes**
 
