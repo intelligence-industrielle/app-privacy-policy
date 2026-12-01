@@ -1,13 +1,13 @@
-**Politique de confidentialité — Gloup**
+**Politique de confidentialité — Gloup Junior**
 
-*En vigueur depuis le 13 novembre 2026.*
+*En vigueur depuis le 1er décembre 2026.*
 
-Gloup (l'« Application ») est une application de jeux éducatifs en français pour les enfants de 2 à 7 ans, publiée par Intelligence Industrielle inc. (« nous »). Elle est conçue pour qu'aucun renseignement sur votre enfant ne quitte votre appareil.
+Gloup Junior (l'« Application », auparavant appelée Gloup) est une application de jeux éducatifs en français pour les enfants de 2 à 11 ans, publiée par Intelligence Industrielle inc. (« nous »). Elle est conçue pour qu'aucun renseignement sur votre enfant ne quitte votre appareil.
 
 **Ce qui reste sur votre appareil**
 
 *   **Les profils d'enfants** : le prénom ou le surnom que vous choisissez, le mois et l'année de naissance (pour adapter les activités à l'âge), et un avatar.
-*   **Le jeu** : les progrès dans les activités, les étoiles, les récompenses, les diplômes, les souhaits de l'enfant (« Demande à un grand ») et vos réglages.
+*   **Le jeu** : les progrès dans les activités, les étoiles, les récompenses, les diplômes, les souhaits de l'enfant (« Demande à un grand »), les activités qu'il aime ou non (ses pouces 👍 👎) et vos réglages.
 
 Ces renseignements sont enregistrés **seulement sur votre appareil**. Ils ne nous sont pas envoyés, ni à personne d'autre. Vous pouvez modifier ou supprimer un profil dans l'espace parents ; supprimer l'Application efface tout.
 
@@ -40,7 +40,7 @@ Les profils et les progrès restent sur l'appareil tant que vous ne les supprime
 
 **Enfants**
 
-Gloup s'adresse aux enfants, mais ne recueille aucun renseignement personnel sur eux : rien n'est envoyé hors de l'appareil. Les achats, les liens et les partages sont réservés aux adultes, derrière la question de l'espace parents. Nous respectons la Loi 25 du Québec, la LPRPDE (Canada), la COPPA (États-Unis) et le RGPD (Europe).
+Gloup Junior s'adresse aux enfants, mais ne recueille aucun renseignement personnel sur eux : rien n'est envoyé hors de l'appareil. Les achats, les liens et les partages sont réservés aux adultes, derrière la question de l'espace parents. Nous respectons la Loi 25 du Québec, la LPRPDE (Canada), la COPPA (États-Unis) et le RGPD (Europe).
 
 **Vos droits**
 

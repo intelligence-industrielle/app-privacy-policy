@@ -1,10 +1,10 @@
-**Terms of Use — Gloup**
+**Terms of Use — Gloup Junior**
 
-These terms apply to the Gloup mobile application (the "Application"), published by Intelligence Industrielle inc. ("we"). By installing or using the Application, you accept them. **Apple's Standard Licensed Application End User License Agreement** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to the Application downloaded from the App Store.
+These terms apply to the Gloup Junior mobile application (the "Application", formerly called Gloup), published by Intelligence Industrielle inc. ("we"). By installing or using the Application, you accept them. **Apple's Standard Licensed Application End User License Agreement** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to the Application downloaded from the App Store.
 
 **The Application**
 
-Gloup offers French-language educational games for children aged 2 to 7. Part of the Application is free forever, with no ads and no time limit. Adults manage profiles, settings and purchases in the parents' area, protected by a question for adults.
+Gloup Junior offers French-language educational games for children aged 2 to 11. Part of the Application is free forever, with no ads: complete activities and one session a day for each child. Adults manage profiles, settings and purchases in the parents' area, protected by a question for adults.
 
 **Gloup Plus and Gloup Famille subscriptions**
 
@@ -38,4 +38,4 @@ These terms are governed by the laws of Quebec and Canada, without depriving a c
 
 **Changes and contact**
 
-We will post any change on this page. Effective 2026-11-13. Questions: support@intelligenceindustrielle.com
+We will post any change on this page. Effective 2026-12-01. Questions: support@intelligenceindustrielle.com

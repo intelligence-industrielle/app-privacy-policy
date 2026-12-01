@@ -1,13 +1,13 @@
-**Privacy Policy — Gloup**
+**Privacy Policy — Gloup Junior**
 
-*Effective November 13, 2026.*
+*Effective December 1, 2026.*
 
-Gloup (the "Application") is a French-language educational games app for children aged 2 to 7, published by Intelligence Industrielle inc. ("we"). It is designed so that no information about your child ever leaves your device.
+Gloup Junior (the "Application", formerly called Gloup) is a French-language educational games app for children aged 2 to 11, published by Intelligence Industrielle inc. ("we"). It is designed so that no information about your child ever leaves your device.
 
 **What stays on your device**
 
 *   **Child profiles**: the first name or nickname you choose, the month and year of birth (to adapt activities to the child's age), and an avatar.
-*   **Play**: progress in activities, stars, rewards, diplomas, the child's wishes ("Ask a grown-up") and your settings.
+*   **Play**: progress in activities, stars, rewards, diplomas, the child's wishes ("Ask a grown-up"), the activities they like or not (their thumbs 👍 👎) and your settings.
 
 This information is stored **only on your device**. It is not sent to us or to anyone else. You can edit or delete a profile in the parents' area; deleting the Application erases everything.
 

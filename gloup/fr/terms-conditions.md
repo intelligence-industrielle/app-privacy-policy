@@ -1,10 +1,10 @@
-**Conditions d'utilisation — Gloup**
+**Conditions d'utilisation — Gloup Junior**
 
-Ces conditions s'appliquent à l'application mobile Gloup (l'« Application »), publiée par Intelligence Industrielle inc. (« nous »). En installant ou en utilisant l'Application, vous les acceptez. Le **Contrat de licence d'utilisateur final standard d'Apple** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) s'applique aussi à l'Application téléchargée sur l'App Store.
+Ces conditions s'appliquent à l'application mobile Gloup Junior (l'« Application », auparavant appelée Gloup), publiée par Intelligence Industrielle inc. (« nous »). En installant ou en utilisant l'Application, vous les acceptez. Le **Contrat de licence d'utilisateur final standard d'Apple** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) s'applique aussi à l'Application téléchargée sur l'App Store.
 
 **L'Application**
 
-Gloup propose des jeux éducatifs en français pour les enfants de 2 à 7 ans. Une partie de l'Application est gratuite pour toujours, sans publicité ni limite de temps. Les adultes gèrent les profils, les réglages et les achats dans l'espace parents, protégé par une question pour les adultes.
+Gloup Junior propose des jeux éducatifs en français pour les enfants de 2 à 11 ans. Une partie de l'Application est gratuite pour toujours, sans publicité : des activités complètes et une partie par jour pour chaque enfant. Les adultes gèrent les profils, les réglages et les achats dans l'espace parents, protégé par une question pour les adultes.
 
 **Abonnements Gloup Plus et Gloup Famille**
 
@@ -38,4 +38,4 @@ Ces conditions sont régies par les lois du Québec et du Canada, sans priver un
 
 **Modifications et contact**
 
-Nous publierons toute modification sur cette page. En vigueur à compter du 2026-11-13. Questions : support@intelligenceindustrielle.com
+Nous publierons toute modification sur cette page. En vigueur à compter du 2026-12-01. Questions : support@intelligenceindustrielle.com
