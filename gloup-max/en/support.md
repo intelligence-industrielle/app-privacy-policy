@@ -5,10 +5,10 @@ Need help with Gloup Minigames (Gloup Mini-jeux)? Write to **support@intelligenc
 **Frequently asked questions**
 
 **What is free?**
-The daily challenge, one session a day and 14 games, with ads. Once your daily session is played, a short video gives you one more (up to 3 a day). The other games show up in the daily challenge.
+One session a day, the daily challenge: five games picked for you from all of them, at your level, with ads. Once your daily session is played, a short video gives you one more (up to 3 a day).
 
 **What do Plus and Génie include?**
-Plus: every game, unlimited sessions and no ads. Génie: also past challenges, detailed statistics, streak protection and a faster collection.
+Plus: pick the game you play, unlimited sessions and no ads. Génie: also past challenges, detailed statistics and streak protection.
 
 **Why ads?**
 They keep the free plan free. Never during a game: now and then between two sessions, and a video only if you choose it. Some present our other apps (Ciboo, Kiplo). With Plus or Génie, no ads at all.

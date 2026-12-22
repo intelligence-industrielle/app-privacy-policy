@@ -1,6 +1,6 @@
 **Privacy Policy — Gloup Minigames**
 
-*Effective December 1, 2026.*
+*Effective December 22, 2026.*
 
 Gloup Minigames (Gloup Mini-jeux, the "App") is a French-language minigames app for ages 13 to 77, published by Intelligence Industrielle inc. ("we"). It is designed so that your information stays on your device.
 
@@ -50,7 +50,7 @@ Purchases are made through Apple's App Store (or Google Play). We never see your
 
 **Updates**
 
-The App checks with **Expo** (our update provider) whether a new version of its content is available. This check contains no information about you.
+When it opens, the App checks with **Expo** (our update provider) whether a new version of its content is available. Expo then receives an identifier created at random for this installation of the App, the device's system, the App version, the IP address and, if the App could not open, the error message. Expo receives neither your first name, nor your age, nor your results. This information is only used to deliver updates, to count the devices that receive them and to fix failures.
 
 **Who has access**
 
@@ -58,11 +58,11 @@ No one at our company has access to your profile or your results, which stay on 
 
 **Retention**
 
-Your profile and results stay on the device until you erase them. Purchase history is kept by Apple, Google and RevenueCat under their own rules and tax obligations; ad data, by Google under its rules.
+Your profile and results stay on the device until you erase them. Purchase history is kept by Apple, Google and RevenueCat under their own rules and tax obligations; ad data, by Google under its rules; update data, by Expo under its rules.
 
 **Age**
 
-The App is intended for people aged 13 and over; it is not directed at children. Your profile and results stay on the device; only the technical data of ads (free plan) and purchases is transmitted, as described above. A subscription is bought with the store account, under Apple's or Google's rules for minors (for example Family Sharing's "Ask to Buy"). We comply with Québec's Law 25, PIPEDA (Canada) and the GDPR (Europe).
+The App is intended for people aged 13 and over; it is not directed at children. Your profile and results stay on the device; only the technical data of ads (free plan), purchases and updates is transmitted, as described above. A subscription is bought with the store account, under Apple's or Google's rules for minors (for example Family Sharing's "Ask to Buy"). We comply with Québec's Law 25, PIPEDA (Canada) and the GDPR (Europe).
 
 **Your rights**
 

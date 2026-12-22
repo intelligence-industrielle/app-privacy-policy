@@ -1,6 +1,6 @@
 **Politique de confidentialité — Gloup Mini-jeux**
 
-*En vigueur depuis le 1er décembre 2026.*
+*En vigueur depuis le 22 décembre 2026.*
 
 Gloup Mini-jeux (l'« Application ») est une application de mini-jeux en français pour les 13 à 77 ans, publiée par Intelligence Industrielle inc. (« nous »). Elle est conçue pour que vos renseignements restent sur votre appareil.
 
@@ -50,7 +50,7 @@ Les achats se font par l'App Store d'Apple (ou Google Play). Nous ne voyons jama
 
 **Mises à jour**
 
-L'Application vérifie auprès d'**Expo** (notre fournisseur de mises à jour) si une nouvelle version de son contenu est disponible. Cette vérification ne contient aucun renseignement sur vous.
+À l'ouverture, l'Application vérifie auprès d'**Expo** (notre fournisseur de mises à jour) si une nouvelle version de son contenu est disponible. Expo reçoit alors un identifiant créé au hasard pour cette installation de l'Application, le système de l'appareil, la version de l'Application, l'adresse IP et, si l'Application n'a pas pu s'ouvrir, le message d'erreur. Expo ne reçoit ni votre prénom, ni votre âge, ni vos résultats. Ces renseignements servent seulement à livrer les mises à jour, à compter les appareils qui les reçoivent et à corriger les pannes.
 
 **Qui y a accès**
 
@@ -58,11 +58,11 @@ Personne chez nous n'a accès à votre profil ni à vos résultats, qui restent 
 
 **Conservation**
 
-Le profil et les résultats restent sur l'appareil tant que vous ne les effacez pas. L'historique des achats est conservé par Apple, Google et RevenueCat selon leurs propres règles et les obligations fiscales ; les données des publicités, par Google selon ses règles.
+Le profil et les résultats restent sur l'appareil tant que vous ne les effacez pas. L'historique des achats est conservé par Apple, Google et RevenueCat selon leurs propres règles et les obligations fiscales ; les données des publicités, par Google selon ses règles ; celles des mises à jour, par Expo selon ses règles.
 
 **Âge**
 
-L'Application s'adresse aux personnes de 13 ans et plus ; elle n'est pas destinée aux enfants. Votre profil et vos résultats restent sur l'appareil ; seules les données techniques des publicités (plan gratuit) et des achats sont transmises, comme décrit plus haut. Un abonnement s'achète avec le compte du magasin, selon les règles d'Apple ou de Google pour les mineurs (par exemple « Demander l'autorisation d'acheter » du Partage familial). Nous respectons la Loi 25 du Québec, la LPRPDE (Canada) et le RGPD (Europe).
+L'Application s'adresse aux personnes de 13 ans et plus ; elle n'est pas destinée aux enfants. Votre profil et vos résultats restent sur l'appareil ; seules les données techniques des publicités (plan gratuit), des achats et des mises à jour sont transmises, comme décrit plus haut. Un abonnement s'achète avec le compte du magasin, selon les règles d'Apple ou de Google pour les mineurs (par exemple « Demander l'autorisation d'acheter » du Partage familial). Nous respectons la Loi 25 du Québec, la LPRPDE (Canada) et le RGPD (Europe).
 
 **Vos droits**
 

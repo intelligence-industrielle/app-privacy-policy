@@ -5,10 +5,10 @@ Besoin d'aide avec Gloup Mini-jeux ? Écrivez à **support@intelligenceindustrie
 **Questions fréquentes**
 
 **Qu'est-ce qui est gratuit ?**
-Le défi du jour, une partie par jour et 14 jeux, avec des publicités. Une fois ta partie du jour jouée, une courte vidéo t'en donne une de plus (jusqu'à 3 par jour). Les autres jeux se découvrent dans le défi du jour.
+Une partie par jour, le défi du jour : cinq jeux tirés pour toi parmi tous les jeux, à ton niveau, avec des publicités. Une fois ta partie du jour jouée, une courte vidéo t'en donne une de plus (jusqu'à 3 par jour).
 
 **Que donnent Plus et Génie ?**
-Plus : tous les jeux, des parties sans limite et aucune publicité. Génie : en plus, les défis des jours passés, des statistiques détaillées, la protection de votre série et une collection plus rapide.
+Plus : choisir le jeu que tu joues, des parties sans limite et aucune publicité. Génie : en plus, les défis des jours passés, des statistiques détaillées et la protection de votre série.
 
 **Pourquoi des publicités ?**
 Elles gardent le plan gratuit gratuit. Jamais pendant un jeu : de temps en temps entre deux parties, et une vidéo seulement si tu la choisis. Certaines présentent nos autres apps (Ciboo, Kiplo). Avec Plus ou Génie, aucune publicité.
