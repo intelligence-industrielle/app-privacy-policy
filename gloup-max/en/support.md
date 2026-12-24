@@ -35,7 +35,7 @@ Settings → Voix: you can turn it off, or turn off only the encouragements. The
 Settings → Jeux proposés dans les parties: turn it off; it won't come back in your sessions and stays available in "Jeu au choix". During a session, "Passer" (skip) also replaces it.
 
 **How do I challenge a friend?**
-Home screen → Amis → Créer un défi: you get a code to send them. Your friend enters it in the same place ("J'ai un code") and plays the same five games, with the same questions.
+Home screen → Amis → Créer un défi: play five games, then send your challenge with your score. Your friend taps the link, or pastes your message in the same place ("J'ai un code"), and plays the same five games, at the same levels, with the same questions. They see who wins, then send you their score the same way.
 
 **Does Gloup Minigames work without the Internet?**
 Yes. The voice is included in the App; the Internet is only used for purchases, updates and the free plan's ads.

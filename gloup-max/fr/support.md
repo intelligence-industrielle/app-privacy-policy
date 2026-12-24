@@ -35,7 +35,7 @@ Réglages → Voix : tu peux l'arrêter, ou couper seulement les encouragements.
 Réglages → Jeux proposés dans les parties : désactive-le ; il ne reviendra plus dans tes parties et restera dans « Jeu au choix ». Pendant une partie, « Passer » le remplace aussi.
 
 **Comment défier un ami ?**
-Accueil → Amis → Créer un défi : tu reçois un code à lui envoyer. Ton ami l'entre au même endroit (« J'ai un code ») et joue les mêmes cinq jeux, avec les mêmes questions.
+Accueil → Amis → Créer un défi : joue cinq jeux, puis envoie ton défi avec ton score. Ton ami touche le lien, ou colle ton message au même endroit (« J'ai un code »), et joue les mêmes cinq jeux, aux mêmes niveaux, avec les mêmes questions. Il voit qui gagne, puis t'envoie son score de la même façon.
 
 **Gloup Mini-jeux marche-t-il sans Internet ?**
 Oui. La voix est incluse dans l'Application ; Internet ne sert qu'aux achats, aux mises à jour et aux publicités du plan gratuit.
