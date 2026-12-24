@@ -11,7 +11,7 @@ One session a day, the daily challenge: five games picked for you from all of th
 Plus: pick the game you play, try it at a higher level, unlimited sessions and no ads. Génie: also past challenges, detailed statistics and streak protection.
 
 **Why ads?**
-They keep the free plan free. Never during a game: now and then between two sessions, and a video only if you choose it. Some present our other apps (Ciboo, Kiplo). With Plus or Génie, no ads at all.
+They keep the free plan free. Never during a game: now and then between two sessions, and a video only if you choose it. Some present our other apps (Gloup Junior, for example). With Plus or Génie, no ads at all.
 
 **Ads based on my interests?**
 Only if you agreed (on iPhone, "Allow tracking"). You can change your mind in Settings → Publicités.

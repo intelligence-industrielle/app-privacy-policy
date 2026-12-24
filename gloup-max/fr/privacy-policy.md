@@ -20,7 +20,7 @@ Ces renseignements sont enregistrés **seulement sur votre appareil**. Ils ne no
 
 **Publicités (plan gratuit)**
 
-Le plan gratuit affiche des publicités : de temps en temps entre deux parties (jamais pendant un jeu) et, si vous la choisissez, une courte vidéo qui donne une partie de plus. Les abonnements Plus et Génie n'en affichent aucune. Certaines publicités présentent nos autres applications (Ciboo, Kiplo).
+Le plan gratuit affiche des publicités : de temps en temps entre deux parties (jamais pendant un jeu) et, si vous la choisissez, une courte vidéo qui donne une partie de plus. Les abonnements Plus et Génie n'en affichent aucune. Certaines publicités présentent nos autres applications (par exemple Gloup Junior).
 
 Les publicités du réseau sont fournies par **Google AdMob** (Google LLC). Pour les afficher, Google reçoit des renseignements techniques sur l'appareil (modèle, système, langue, adresse IP, qui sert aussi à estimer le pays ou la région) et des données sur les publicités affichées et touchées.
 

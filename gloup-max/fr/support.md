@@ -11,7 +11,7 @@ Une partie par jour, le défi du jour : cinq jeux tirés pour toi parmi tous les
 Plus : choisir le jeu que tu joues, l'essayer à un niveau plus haut, des parties sans limite et aucune publicité. Génie : en plus, les défis des jours passés, des statistiques détaillées et la protection de ta série.
 
 **Pourquoi des publicités ?**
-Elles gardent le plan gratuit gratuit. Jamais pendant un jeu : de temps en temps entre deux parties, et une vidéo seulement si tu la choisis. Certaines présentent nos autres apps (Ciboo, Kiplo). Avec Plus ou Génie, aucune publicité.
+Elles gardent le plan gratuit gratuit. Jamais pendant un jeu : de temps en temps entre deux parties, et une vidéo seulement si tu la choisis. Certaines présentent nos autres apps (par exemple Gloup Junior). Avec Plus ou Génie, aucune publicité.
 
 **Des pubs selon mes intérêts ?**
 Seulement si tu l'as accepté (sur iPhone, « Autoriser le suivi »). Tu peux changer d'idée dans Réglages → Publicités.

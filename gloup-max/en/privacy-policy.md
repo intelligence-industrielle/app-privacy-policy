@@ -20,7 +20,7 @@ This information is stored **only on your device**. It is not sent to us or to a
 
 **Ads (free plan)**
 
-The free plan shows ads: now and then between two sessions (never during a game) and, if you choose it, a short video that gives one more session. The Plus and Génie subscriptions show none. Some ads present our other apps (Ciboo, Kiplo).
+The free plan shows ads: now and then between two sessions (never during a game) and, if you choose it, a short video that gives one more session. The Plus and Génie subscriptions show none. Some ads present our other apps (Gloup Junior, for example).
 
 Network ads are provided by **Google AdMob** (Google LLC). To show them, Google receives technical information about the device (model, system, language, IP address, which is also used to estimate the country or region) and data about the ads shown and tapped.
 
