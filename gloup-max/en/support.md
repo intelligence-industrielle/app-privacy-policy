@@ -5,10 +5,10 @@ Need help with Gloup Minigames (Gloup Mini-jeux)? Write to **support@intelligenc
 **Frequently asked questions**
 
 **What is free?**
-One session a day, the daily challenge: five games picked for you from all of them, at your level, with ads. Once your daily session is played, a short video gives you one more (up to 3 a day).
+The daily challenge: five games picked for you from all of them, at your level, with ads. After that, as many sessions as you like: a short video before each one.
 
 **What do Plus and Génie include?**
-Plus: pick the game you play, try it at a higher level, unlimited sessions and no ads. Génie: also past challenges, detailed statistics and streak protection.
+Plus: no ads (play again without watching a video), pick the game you play and try it at a higher level. Génie: also past challenges, detailed statistics and streak protection.
 
 **Why ads?**
 They keep the free plan free. Never during a game: now and then between two sessions, and a video only if you choose it. Some present our other apps (Gloup Junior, for example). With Plus or Génie, no ads at all.
@@ -35,7 +35,7 @@ Settings → Voix: you can turn it off, or turn off only the encouragements. The
 Settings → Jeux proposés dans les parties: turn it off; it won't come back in your sessions and stays available in "Jeu au choix". During a session, "Passer" (skip) also replaces it.
 
 **How do I challenge a friend?**
-Home screen → Amis → Créer un défi: play five games, then send your challenge with your score. Your friend taps the link, or pastes your message in the same place ("J'ai un code"), and plays the same five games, at the same levels, with the same questions. They see who wins, then send you their score the same way.
+Home screen → Amis → Créer un défi: play five games, then send your challenge with your score. Your friend taps the link: the page that opens starts the challenge in the app, or shows where to get it. They play the same five games, at the same levels, with the same questions, see who wins, then send you their score the same way. If the link does not open the app, they copy your message and paste it in Amis → J'ai un code.
 
 **Does Gloup Minigames work without the Internet?**
 Yes. The voice is included in the App; the Internet is only used for purchases, updates and the free plan's ads.

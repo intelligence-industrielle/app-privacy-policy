@@ -1,6 +1,6 @@
 **Politique de confidentialité — Gloup Mini-jeux**
 
-*En vigueur depuis le 22 décembre 2026.*
+*En vigueur depuis le 24 décembre 2026.*
 
 Gloup Mini-jeux (l'« Application ») est une application de mini-jeux en français pour les 13 à 77 ans, publiée par Intelligence Industrielle inc. (« nous »). Elle est conçue pour que vos renseignements restent sur votre appareil.
 
@@ -42,7 +42,9 @@ Si vous choisissez une heure de rappel (Réglages → Rappel du défi du jour), 
 
 **Ce que vous choisissez de partager**
 
-Vous pouvez partager votre score du défi, votre niveau ou un code de défi pour un ami. Le message passe par la fenêtre de partage de votre appareil, vers la destination que vous choisissez ; nous ne le recevons pas. Il contient ce qui est affiché (score, série, niveau, code de défi), jamais votre âge.
+Vous pouvez partager votre score du défi, votre niveau ou un code de défi pour un ami. Le message passe par la fenêtre de partage de votre appareil, vers la destination que vous choisissez ; nous ne le recevons pas. Il contient ce qui est affiché (score, série, niveau, code de défi) et, dans le lien d'un défi ou d'une carte de joueur, votre prénom et votre avatar, jamais votre âge.
+
+Ce lien ouvre une petite page web (gloup-mini-jeux.vercel.app), qui lance l'Application ou montre où la télécharger. Le prénom, l'avatar et les points restent dans le navigateur de la personne qui l'ouvre : la page ne les envoie pas et n'enregistre rien. L'hébergeur de la page, **Vercel**, reçoit seulement ce que reçoit tout site web : l'adresse IP, le type de navigateur et le code du défi.
 
 **Abonnement (Plus, Génie)**
 
@@ -54,7 +56,7 @@ Les achats se font par l'App Store d'Apple (ou Google Play). Nous ne voyons jama
 
 **Qui y a accès**
 
-Personne chez nous n'a accès à votre profil ni à vos résultats, qui restent sur votre appareil. Nos sous-traitants, chacun pour sa seule tâche : Apple et Google (achats), RevenueCat (vérification de l'abonnement), Expo (mises à jour), Google (publicités du plan gratuit). Ils peuvent traiter les renseignements techniques hors du Québec (notamment aux États-Unis) ; nous les choisissons et les encadrons pour que ces renseignements y bénéficient d'une protection adéquate. Nous pouvons divulguer des renseignements si la loi l'exige.
+Personne chez nous n'a accès à votre profil ni à vos résultats, qui restent sur votre appareil. Nos sous-traitants, chacun pour sa seule tâche : Apple et Google (achats), RevenueCat (vérification de l'abonnement), Expo (mises à jour), Google (publicités du plan gratuit), Vercel (la page des liens envoyés aux amis). Ils peuvent traiter les renseignements techniques hors du Québec (notamment aux États-Unis) ; nous les choisissons et les encadrons pour que ces renseignements y bénéficient d'une protection adéquate. Nous pouvons divulguer des renseignements si la loi l'exige.
 
 **Conservation**
 

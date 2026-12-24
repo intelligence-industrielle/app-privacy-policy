@@ -1,6 +1,6 @@
 **Privacy Policy — Gloup Minigames**
 
-*Effective December 22, 2026.*
+*Effective December 24, 2026.*
 
 Gloup Minigames (Gloup Mini-jeux, the "App") is a French-language minigames app for ages 13 to 77, published by Intelligence Industrielle inc. ("we"). It is designed so that your information stays on your device.
 
@@ -42,7 +42,9 @@ If you choose a reminder time (Settings → Rappel du défi du jour), the App as
 
 **What you choose to share**
 
-You can share your daily challenge score, your level or a challenge code for a friend. The message goes through your device's share sheet, to the destination you choose; we do not receive it. It contains what is shown on screen (score, streak, level, challenge code), never your age.
+You can share your daily challenge score, your level or a challenge code for a friend. The message goes through your device's share sheet, to the destination you choose; we do not receive it. It contains what is shown on screen (score, streak, level, challenge code) and, in the link of a challenge or a player card, your first name and avatar, never your age.
+
+That link opens a small web page (gloup-mini-jeux.vercel.app), which starts the App or shows where to download it. The first name, avatar and points stay in the browser of the person who opens it: the page does not send them and stores nothing. The page's host, **Vercel**, receives only what any website receives: the IP address, the type of browser and the challenge code.
 
 **Subscriptions (Plus, Génie)**
 
@@ -54,7 +56,7 @@ When it opens, the App checks with **Expo** (our update provider) whether a new 
 
 **Who has access**
 
-No one at our company has access to your profile or your results, which stay on your device. Our service providers, each for its own task only: Apple and Google (purchases), RevenueCat (subscription check), Expo (updates), Google (free plan ads). They may process technical information outside Québec (notably in the United States); we choose and oversee them so that this information receives adequate protection there. We may disclose information if required by law.
+No one at our company has access to your profile or your results, which stay on your device. Our service providers, each for its own task only: Apple and Google (purchases), RevenueCat (subscription check), Expo (updates), Google (free plan ads), Vercel (the page of links sent to friends). They may process technical information outside Québec (notably in the United States); we choose and oversee them so that this information receives adequate protection there. We may disclose information if required by law.
 
 **Retention**
 

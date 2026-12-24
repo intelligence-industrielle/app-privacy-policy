@@ -5,10 +5,10 @@ Besoin d'aide avec Gloup Mini-jeux ? Écris à **support@intelligenceindustriell
 **Questions fréquentes**
 
 **Qu'est-ce qui est gratuit ?**
-Une partie par jour, le défi du jour : cinq jeux tirés pour toi parmi tous les jeux, à ton niveau, avec des publicités. Une fois ta partie du jour jouée, une courte vidéo t'en donne une de plus (jusqu'à 3 par jour).
+Le défi du jour : cinq jeux tirés pour toi parmi tous les jeux, à ton niveau, avec des publicités. Ensuite, autant de parties que tu veux : une courte vidéo avant chacune.
 
 **Que donnent Plus et Génie ?**
-Plus : choisir le jeu que tu joues, l'essayer à un niveau plus haut, des parties sans limite et aucune publicité. Génie : en plus, les défis des jours passés, des statistiques détaillées et la protection de ta série.
+Plus : aucune publicité (tu repars sans regarder de vidéo), choisir le jeu que tu joues et l'essayer à un niveau plus haut. Génie : en plus, les défis des jours passés, des statistiques détaillées et la protection de ta série.
 
 **Pourquoi des publicités ?**
 Elles gardent le plan gratuit gratuit. Jamais pendant un jeu : de temps en temps entre deux parties, et une vidéo seulement si tu la choisis. Certaines présentent nos autres apps (par exemple Gloup Junior). Avec Plus ou Génie, aucune publicité.
@@ -35,7 +35,7 @@ Réglages → Voix : tu peux l'arrêter, ou couper seulement les encouragements.
 Réglages → Jeux proposés dans les parties : désactive-le ; il ne reviendra plus dans tes parties et restera dans « Jeu au choix ». Pendant une partie, « Passer » le remplace aussi.
 
 **Comment défier un ami ?**
-Accueil → Amis → Créer un défi : joue cinq jeux, puis envoie ton défi avec ton score. Ton ami touche le lien, ou colle ton message au même endroit (« J'ai un code »), et joue les mêmes cinq jeux, aux mêmes niveaux, avec les mêmes questions. Il voit qui gagne, puis t'envoie son score de la même façon.
+Accueil → Amis → Créer un défi : joue cinq jeux, puis envoie ton défi avec ton score. Ton ami touche le lien : la page qui s'ouvre lance le défi dans l'app, ou lui montre où la prendre. Il joue les mêmes cinq jeux, aux mêmes niveaux, avec les mêmes questions, voit qui gagne, puis t'envoie son score de la même façon. Si le lien n'ouvre pas l'app, il copie ton message et le colle dans Amis → J'ai un code.
 
 **Gloup Mini-jeux marche-t-il sans Internet ?**
 Oui. La voix est incluse dans l'Application ; Internet ne sert qu'aux achats, aux mises à jour et aux publicités du plan gratuit.

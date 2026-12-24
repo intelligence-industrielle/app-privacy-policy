@@ -4,7 +4,7 @@ These terms apply to the Gloup Minigames mobile application (Gloup Mini-jeux, th
 
 **The App**
 
-Gloup Minigames offers short logic, memory, word, math, culture and music games, in French, for ages 13 to 77. Part of the App is free forever, with ads: one session a day, the daily challenge. The games train attention and memory for fun; they are neither a medical test nor a treatment.
+Gloup Minigames offers short logic, memory, word, math, culture and music games, in French, for ages 13 to 77. Part of the App is free forever, with ads: the daily challenge, then more sessions, each after a short video. The games train attention and memory for fun; they are neither a medical test nor a treatment.
 
 **Plus and Génie subscriptions**
 
@@ -41,4 +41,4 @@ These terms are governed by the laws of Québec and Canada, without depriving a 
 
 **Changes and contact**
 
-We will post any change on this page. Effective 2026-12-22. Questions: support@intelligenceindustrielle.com
+We will post any change on this page. Effective 2026-12-24. Questions: support@intelligenceindustrielle.com
