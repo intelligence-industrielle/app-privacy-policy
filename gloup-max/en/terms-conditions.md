@@ -4,7 +4,7 @@ These terms apply to the Gloup Minigames mobile application (Gloup Mini-jeux, th
 
 **The App**
 
-Gloup Minigames offers short logic, memory, word, math, culture and music games, in French, for ages 13 to 77. Part of the App is free forever, with ads: the daily challenge, then more sessions, each after a short video. The games train attention and memory for fun; they are neither a medical test nor a treatment.
+Gloup Minigames offers short logic, memory, word, math, culture and music games, in English and in French, for ages 13 to 77. Part of the App is free forever, with ads: the daily challenge, then more sessions, each after a short video. The games train attention and memory for fun; they are neither a medical test nor a treatment.
 
 **Plus and Génie subscriptions**
 
@@ -13,11 +13,11 @@ Gloup Minigames offers short logic, memory, word, math, culture and music games,
 *   Payment is charged to your App Store (or Google Play) account at confirmation of purchase, or at the end of the trial.
 *   The subscription renews automatically for the same duration, at the same price, unless it is cancelled at least 24 hours before the end of the current period.
 *   You manage and cancel the subscription in your App Store account settings (Settings → your name → Subscriptions) or in Google Play. Cancellation takes effect at the end of the current period; the period already started is not refunded, except under Apple's or Google's rules.
-*   "Restaurer mes achats" (restore purchases), in the App, finds a subscription on another device signed in to the same store account.
+*   "Restore my purchases", in the App, finds a subscription on another device signed in to the same store account.
 
 **Ads**
 
-The free plan shows ads, from Google AdMob and for our other apps; Plus and Génie show none. Third-party ads, and the sites or apps they lead to, are the responsibility of their advertisers, not ours. To report an inappropriate ad: Settings → Publicités → Signaler une publicité.
+The free plan shows ads, from Google AdMob and for our other apps; Plus and Génie show none. Third-party ads, and the sites or apps they lead to, are the responsibility of their advertisers, not ours. To report an inappropriate ad: Settings → Ads → Report an ad.
 
 **Permitted use**
 
@@ -41,4 +41,4 @@ These terms are governed by the laws of Québec and Canada, without depriving a 
 
 **Changes and contact**
 
-We will post any change on this page. Effective 2026-12-24. Questions: support@intelligenceindustrielle.com
+We will post any change on this page. Effective 2026-12-25. Questions: support@intelligenceindustrielle.com

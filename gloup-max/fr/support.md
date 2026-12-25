@@ -34,8 +34,14 @@ Réglages → Voix : tu peux l'arrêter, ou couper seulement les encouragements.
 **Un jeu ne me plaît pas.**
 Réglages → Jeux proposés dans les parties : désactive-le ; il ne reviendra plus dans tes parties et restera dans « Jeu au choix ». Pendant une partie, « Passer » le remplace aussi.
 
+**Comment changer la langue ?**
+L'app suit ton téléphone : en français sur un téléphone en français, en anglais sur les autres. Pour choisir : Réglages → Langue.
+
 **Comment défier un ami ?**
 Accueil → Amis → Créer un défi : joue cinq jeux, puis envoie ton défi avec ton score. Ton ami touche le lien : la page qui s'ouvre lance le défi dans l'app, ou lui montre où la prendre. Il joue les mêmes cinq jeux, aux mêmes niveaux, avec les mêmes questions, voit qui gagne, puis t'envoie son score de la même façon. Si le lien n'ouvre pas l'app, il copie ton message et le colle dans Amis → J'ai un code.
+
+**Mon ami joue en anglais : est-ce équitable ?**
+Oui. Vous avez les mêmes jeux, aux mêmes niveaux, et les mêmes questions dans les quiz. Dans les jeux de mots, chacun reçoit des mots de sa langue, autant et aussi difficiles.
 
 **Gloup Mini-jeux marche-t-il sans Internet ?**
 Oui. La voix est incluse dans l'Application ; Internet ne sert qu'aux achats, aux mises à jour et aux publicités du plan gratuit.

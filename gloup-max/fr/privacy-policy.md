@@ -1,13 +1,13 @@
 **Politique de confidentialité — Gloup Mini-jeux**
 
-*En vigueur depuis le 24 décembre 2026.*
+*En vigueur depuis le 25 décembre 2026.*
 
-Gloup Mini-jeux (l'« Application ») est une application de mini-jeux en français pour les 13 à 77 ans, publiée par Intelligence Industrielle inc. (« nous »). Elle est conçue pour que vos renseignements restent sur votre appareil.
+Gloup Mini-jeux (l'« Application ») est une application de mini-jeux en français et en anglais pour les 13 à 77 ans, publiée par Intelligence Industrielle inc. (« nous »). Elle est conçue pour que vos renseignements restent sur votre appareil.
 
 **Ce qui reste sur votre appareil**
 
 *   **Votre profil** : le prénom ou le surnom que vous choisissez, votre tranche d'âge (pour régler le niveau de départ des jeux) et un avatar.
-*   **Le jeu** : vos niveaux et vos résultats dans chaque jeu, vos défis du jour, votre série, votre collection de cartes, vos statistiques et vos réglages (son, voix, apparence, rythme, heure du rappel, choix pour les publicités).
+*   **Le jeu** : vos niveaux et vos résultats dans chaque jeu, vos défis du jour, votre série, votre collection de cartes, vos statistiques et vos réglages (langue, son, voix, apparence, rythme, heure du rappel, choix pour les publicités).
 
 Ces renseignements sont enregistrés **seulement sur votre appareil**. Ils ne nous sont pas envoyés, ni à personne d'autre. Réglages → « Recommencer à zéro » les efface ; supprimer l'Application efface tout.
 

@@ -4,7 +4,7 @@ Ces conditions s'appliquent à l'application mobile Gloup Mini-jeux (l'« Applic
 
 **L'Application**
 
-Gloup Mini-jeux propose de courts jeux de logique, de mémoire, de mots, de calcul, de culture et de musique, en français, pour les 13 à 77 ans. Une partie de l'Application est gratuite pour toujours, avec des publicités : le défi du jour, puis d'autres parties, chacune après une courte vidéo. Les jeux entraînent l'attention et la mémoire pour le plaisir ; ils ne sont ni un test médical ni un traitement.
+Gloup Mini-jeux propose de courts jeux de logique, de mémoire, de mots, de calcul, de culture et de musique, en français et en anglais, pour les 13 à 77 ans. Une partie de l'Application est gratuite pour toujours, avec des publicités : le défi du jour, puis d'autres parties, chacune après une courte vidéo. Les jeux entraînent l'attention et la mémoire pour le plaisir ; ils ne sont ni un test médical ni un traitement.
 
 **Abonnements Plus et Génie**
 
@@ -41,4 +41,4 @@ Ces conditions sont régies par les lois du Québec et du Canada, sans priver un
 
 **Modifications et contact**
 
-Nous publierons toute modification sur cette page. En vigueur à compter du 2026-12-24. Questions : support@intelligenceindustrielle.com
+Nous publierons toute modification sur cette page. En vigueur à compter du 2026-12-25. Questions : support@intelligenceindustrielle.com

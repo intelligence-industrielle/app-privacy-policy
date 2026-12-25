@@ -1,15 +1,15 @@
 **Privacy Policy — Gloup Minigames**
 
-*Effective December 24, 2026.*
+*Effective December 25, 2026.*
 
-Gloup Minigames (Gloup Mini-jeux, the "App") is a French-language minigames app for ages 13 to 77, published by Intelligence Industrielle inc. ("we"). It is designed so that your information stays on your device.
+Gloup Minigames (Gloup Mini-jeux, the "App") is a minigames app in English and in French for ages 13 to 77, published by Intelligence Industrielle inc. ("we"). It is designed so that your information stays on your device.
 
 **What stays on your device**
 
 *   **Your profile**: the first name or nickname you choose, your age range (to set the starting level of the games) and an avatar.
-*   **The game**: your levels and results in each game, your daily challenges, your streak, your card collection, your statistics and your settings (sound, voice, appearance, pace, reminder time, ad choice).
+*   **The game**: your levels and results in each game, your daily challenges, your streak, your card collection, your statistics and your settings (language, sound, voice, appearance, pace, reminder time, ad choice).
 
-This information is stored **only on your device**. It is not sent to us or to anyone else. Settings → "Recommencer à zéro" (start over) erases it; deleting the App erases everything.
+This information is stored **only on your device**. It is not sent to us or to anyone else. Settings → "Start over" erases it; deleting the App erases everything.
 
 **What the App does not do**
 
@@ -26,19 +26,19 @@ Network ads are provided by **Google AdMob** (Google LLC). To show them, Google 
 
 *   **Ads based on your interests: off by default.** Before the first ad, the App asks for your choice. On iPhone, this is the iOS prompt ("Allow tracking"): if you decline, Google does not receive the device's advertising identifier. On Android, the advertising identifier is used for interest-based ads only if you answered yes.
 *   Without your consent, ads are general: Google picks them from the context (the app, the country, the language), without an interest profile.
-*   You can change your mind at any time: Settings → Publicités (and, on iPhone, iOS Settings → Privacy & Security → Tracking).
-*   In Europe, the United Kingdom and Switzerland, a Google consent form appears at first launch; Settings → Publicités lets you review your choices.
-*   Ad content is limited to the "parental guidance" (PG) rating. To report an inappropriate ad: Settings → Publicités → Signaler une publicité.
+*   You can change your mind at any time: Settings → Ads (and, on iPhone, iOS Settings → Privacy & Security → Tracking).
+*   In Europe, the United Kingdom and Switzerland, a Google consent form appears at first launch; Settings → Ads lets you review your choices.
+*   Ad content is limited to the "parental guidance" (PG) rating. To report an inappropriate ad: Settings → Ads → Report an ad.
 
 Google handles this information under its own rules: https://policies.google.com/technologies/ads
 
 **The motion sensor**
 
-One game, "La bille" (the marble), is played by tilting the phone: it reads the device's motion sensor during the game. These readings are only used to roll the marble; they are neither stored nor sent.
+One game, "The marble", is played by tilting the phone: it reads the device's motion sensor during the game. These readings are only used to roll the marble; they are neither stored nor sent.
 
 **The daily challenge reminder**
 
-If you choose a reminder time (Settings → Rappel du défi du jour), the App asks for permission to show notifications, then schedules the reminder **on the device**: no server sends it. You can turn it off in the App's settings or in the phone's settings.
+If you choose a reminder time (Settings → Daily challenge reminder), the App asks for permission to show notifications, then schedules the reminder **on the device**: no server sends it. You can turn it off in the App's settings or in the phone's settings.
 
 **What you choose to share**
 
@@ -68,7 +68,7 @@ The App is intended for people aged 13 and over; it is not directed at children.
 
 **Your rights**
 
-You may request access to your information, its correction or deletion, and withdraw your consent. Since we keep no information about you, "Recommencer à zéro" or deleting the App is enough; for ads, Settings → Publicités, or Google (https://myadcenter.google.com). For purchase history, write to us; we reply within 30 days.
+You may request access to your information, its correction or deletion, and withdraw your consent. Since we keep no information about you, "Start over" or deleting the App is enough; for ads, Settings → Ads, or Google (https://myadcenter.google.com). For purchase history, write to us; we reply within 30 days.
 
 **Person in charge and contact**
 
